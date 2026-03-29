@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+.header, .footer {
+  padding: 16px;
+  text-align: center;
+  background: #eee;
+}
+.container {
+  display: flex;
+}
+.filters {
+  width: 200px;
+  padding: 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 16px;
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+img {
+  max-width: 100%;
+}
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .container {
+    flex-direction: column;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
